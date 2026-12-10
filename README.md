@@ -1,6 +1,6 @@
 ## Hi there, I'm Palash Malviya 👋
 
-B.Tech Computer Science & Engineering student (2025–2029) at **IILM College of Engineering & Technology** (CGPA: 9.17/10). Focused on software development, containerized deployment, and strengthening problem-solving fundamentals through Data Structures & Algorithms.
+B.Tech Computer Science & Engineering student (2025–2029) at **IILM College of Engineering & Technology**. Focused on software development, containerized deployment, and strengthening problem-solving fundamentals through Data Structures & Algorithms.
 
 ---
 
